@@ -1,0 +1,2 @@
+Welcome to the Resume wiki!
+![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj77svwy8_ZAhUX7WMKHUDYBbAQjRx6BAgAEAY&url=https%3A%2F%2Fwww.youtube.com%2Fchannel%2FUCPpxYuf-X6ZHW1uVBeaRQ-Q&psig=AOvVaw1lIfF2SQzQEVMQ6S_HZir2&ust=1520147233638908)
